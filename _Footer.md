@@ -1,1 +1,1 @@
-by Vasya Pankov and Marat-Lox
+by Vasya Pankov
